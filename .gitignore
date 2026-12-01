@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Builds y caché de Angular
+dist/
+.angular/
+
+# Base de datos SQLite local
+*.db
+
+# Entorno y secretos
+.env
+.env.*
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
